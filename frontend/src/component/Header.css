@@ -8,7 +8,7 @@
   width: 100%;
   height: 100vh;
   background-color: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7));
-  background:url('C:/Users/harik/OneDrive/Desktop/netflix_in_react/frontend/src/img/header-image.png'); 
+  /* background:url('C:/Users/harik/OneDrive/Desktop/netflix_in_react/frontend/src/img/header-image.png');  */
   background-size: cover;
   background-position:center ;
   padding: 10px 8%;

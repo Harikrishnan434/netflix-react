@@ -2,3 +2,13 @@
 .hari{
   padding: 20px;
 }
+*{
+  padding: 0% !important;
+  margin: 0% !important;
+  box-sizing: border-box;
+}
+body{
+  width: 100vw !important;
+  height: fit-content !important;
+  overflow-x: hidden !important;
+}
